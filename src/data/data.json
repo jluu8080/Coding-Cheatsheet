@@ -1,0 +1,10 @@
+[
+  {
+    "id": 1,
+    "name": "Event Delegation",
+    "language": "JavaScript",
+    "desc": "One listener on a parent handles clicks for its children.",
+    "code": "container.addEventListener('click', e => {...})",
+    "output": "asdadasad"
+  }
+]

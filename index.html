@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>coding-cheat-sheet</title>
+  </head>
+  <body>
+
+    <main class="homePage">
+      <section class="tableOfContents">
+        <div class="tableOfContents_header">
+          <p class="tableOfContents_title">Table of Contents</p>
+
+          <div class="tableOfContents_filterContainer">
+            <button class="tableOfContents_filterBtn">HTML</button>
+
+            <button class="tableOfContents_filterBtn">SASS</button>
+
+            <button class="tableOfContents_filterBtn">CSS</button>
+
+            <button class="tableOfContents_filterBtn">JS</button>
+          </div>
+        </div>
+
+        <div class="tableOfContents_content">
+
+          <div class="tableOfContents_entryContainer">
+            <div class="entryCard">
+              <div class="entryCard_titleContainer">
+                <p class="entryCard_title">Event Delegation</p>
+
+                <p class="entryCard_language">JS</p>
+              </div>
+
+              <p class="entryCard_desc">asdadasddadsdadsadadsad</p>
+            </div>
+
+
+          </div>
+        </div>
+      </section>
+
+      <div id="viewer">
+        <section class="entryView">
+          <div class="entryView_titleContainer">
+            <p class="entryView_title">Event Delegation</p>
+
+            <p class="entryView_language">JS</p>
+          </div>
+
+          <p class="entryView_desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nostrum voluptatem obcaecati ipsum! Vel at voluptate quas vitae quo adipisci aut deserunt, magnam laudantium a delectus saepe ratione eum reprehenderit aliquid!</p>
+
+          <div class="entryView_codeContainer">
+            <div class="entryView_codeTitleContainer">
+              <p class="entryView_codeTitle">Code Snippet</p>
+
+              <p class="entryView_codeLanguage">JS</p>
+            </div>
+
+            <div class="entryView_codeContainer">
+              <p class="entryView_codeContTitle">CODE</p>
+
+              <p class="entryView_codeContCode">Print("Hi")</p>
+            </div>
+
+            <div class="entryView_codeOutputContainer">
+              <p class="entryView_codeOutTitle">OUTPUT</p>
+
+              <p class="entryView_codeOutOutput">Hi</p>
+            </div>
+          </div>
+
+          <div class="entryView_btnsContainer">
+            <button class="entryView_btn copyCodeBtn">Copy Code</button>
+
+            <button class="entryView_btn editBtn">Edit</button>
+
+            <button class="entryView_btn deleteBtn">Delete</button>
+          </div>
+        </section>
+
+        <section class="newSnippetView">
+          <div class="newSnippetView_top">
+
+            <!-- Title Input -->
+            <div class="newSnippetView_inputContainer">
+              <p>Title:</p>
+              <input type="text" name="Title Input" id="titleInput">
+            </div>
+
+            <!-- Language Input -->
+            <div class="newSnippetView_inputContainer">
+              <p>Language:</p>
+              
+              <select name="Language Dropdown" id="langDropdown">
+                <option value="HTML">HTML</option>
+                <option value="CSS">CSS</option>
+                <option value="SCSS">SASS</option>
+                <option value="JS">JS</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="newSnippetView_bottom">
+            
+            <!-- Code Description Input -->
+            <div class="newSnippetView_inputContainer">
+              <p>Code Description:</p>
+
+              <textarea name="Code Desc Textarea" id="codeDescTxtArea"></textarea>
+            </div>
+
+
+            <!-- Code Snippet Input -->
+            <div class="newSnippetView_inputContainer">
+              <p>Code Snippet:</p>
+
+              <textarea name="Code Snippet Text Area" id="codeSnippTxtArea"></textarea>
+            </div>
+
+            <!-- Code Output Input -->
+            <div class="newSnippetView_inputContainer">
+              <p>Code Output:</p>
+
+              <textarea name="Code Output Textarea" id="codeOutTxtArea"></textarea>
+            </div>
+
+            <div class="newSnippetView_btnsContainer">
+              <button class="newSnippetView_btn saveEntryBtn">Save Entry</button>
+
+              <button class="newSnippetView_btn cancelEntryBtn">Cancel Entry</button>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

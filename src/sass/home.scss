@@ -1,0 +1,237 @@
+.homePage
+{
+
+    display:flex;
+    padding: 20px;
+
+    .tableOfContents
+    {
+        width: 500px;
+        background-color: lightcoral;
+
+        .tableOfContents_header
+        {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .tableOfContents_title
+        {
+
+        }
+
+        .tableOfContents_filterContainer
+        {
+            display:flex;
+            gap: 10px;
+        }
+
+        .tableOfContents_filterBtn
+        {
+            padding: 10px;
+            
+            border-color: transparent;
+            border-radius: 8px;
+
+        }
+
+        .tableOfContents_content
+        {
+
+        }
+
+        .tableOfContents_entryContainer
+        {
+            background-color: lightblue;
+            padding: 10px;
+        }
+    }
+
+
+    .entryCard
+    {
+        background-color: lightpink;
+        padding: 10px;
+
+        p
+        {
+            margin: 0;
+        }
+
+        .entryCard_titleContainer
+        {
+            display:flex;
+            justify-content: space-between;
+        }
+
+        .entryCard_title
+        {
+
+        }
+
+        .entryCard_language
+        {
+
+        }
+
+        .entryCard_desc
+        {
+
+        }
+    }
+
+
+    #viewer
+    {
+        display:flex;
+        flex-direction: column;
+    }
+
+
+    .entryView
+    {
+        width: 800px;
+        background-color: lightgoldenrodyellow;
+
+        .entryView_titleContainer
+        {
+            display: flex;
+            gap: 20px;
+        }
+
+        .entryView_title
+        {
+
+        }
+
+        .entryView_language
+        {
+
+        }
+
+        .entryView_desc
+        {
+
+        }
+
+        .entryView_codeContainer
+        {
+            width: 500px;
+
+            background-color: lightgreen;
+        }
+
+        .entryView_codeTitleContainer
+        {
+            display:flex;
+            justify-content: space-between;
+        }
+
+        .entryView_codeTitle
+        {
+
+        }
+
+        .entryView_codeLanguage
+        {
+
+        }
+
+        .entryView_codeContTitle
+        {
+
+        }
+
+        .entryView_codeContCode
+        {
+
+        }
+
+        .entryView_codeOutputContainer
+        {
+            background-color: lightblue;
+        }
+
+        .entryView_codeOutTitle
+        {
+
+        }
+
+        .entryView_codeOutOutput
+        {
+
+        }
+
+        .entryView_btnsContainer
+        {
+            width: 500px;
+            background-color: lightpink;
+        }
+
+        .entryView_btn
+        {
+            padding: 10px;
+            
+            border: 1px solid black;
+            border-radius: 8px;
+
+
+            &.copyCodeBtn
+            {
+
+            }
+
+            &.editBtn
+            {
+
+            }
+
+            &.deleteBtn
+            {
+
+            }
+        }
+    }
+
+    .newSnippetView
+    {
+        width: 800px;
+        background-color: lightcyan;
+
+        .newSnippetView_top
+        {
+
+        }
+
+        .newSnippetView_bottom
+        {
+
+        }
+
+        .newSnippetView_inputContainer
+        {
+
+        }
+
+        .newSnippetView_btnsContainer
+        {
+            width: 500px;
+            background-color: lavender;
+
+            display:flex;
+            justify-content: center;
+            gap: 25px;
+        }
+
+        .newSnippetView_btn
+        {
+            
+            padding: 10px;
+            
+            border: 1px solid black;
+            border-radius: 8px;
+        }
+    }
+}

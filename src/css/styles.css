@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+}
+
+h1, h2, h3, h4, h5, h6, p {
+  margin-bottom: 16px;
+}
+
+.homePage {
+  display: flex;
+  padding: 20px;
+}
+.homePage .tableOfContents {
+  width: 500px;
+  background-color: lightcoral;
+}
+.homePage .tableOfContents .tableOfContents_header {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.homePage .tableOfContents .tableOfContents_filterContainer {
+  display: flex;
+  gap: 10px;
+}
+.homePage .tableOfContents .tableOfContents_filterBtn {
+  padding: 10px;
+  border-color: transparent;
+  border-radius: 8px;
+}
+.homePage .tableOfContents .tableOfContents_entryContainer {
+  background-color: lightblue;
+  padding: 10px;
+}
+.homePage .entryCard {
+  background-color: lightpink;
+  padding: 10px;
+}
+.homePage .entryCard p {
+  margin: 0;
+}
+.homePage .entryCard .entryCard_titleContainer {
+  display: flex;
+  justify-content: space-between;
+}
+.homePage #viewer {
+  display: flex;
+  flex-direction: column;
+}
+.homePage .entryView {
+  width: 800px;
+  background-color: lightgoldenrodyellow;
+}
+.homePage .entryView .entryView_titleContainer {
+  display: flex;
+  gap: 20px;
+}
+.homePage .entryView .entryView_codeContainer {
+  width: 500px;
+  background-color: lightgreen;
+}
+.homePage .entryView .entryView_codeTitleContainer {
+  display: flex;
+  justify-content: space-between;
+}
+.homePage .entryView .entryView_codeOutputContainer {
+  background-color: lightblue;
+}
+.homePage .entryView .entryView_btnsContainer {
+  width: 500px;
+  background-color: lightpink;
+}
+.homePage .entryView .entryView_btn {
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 8px;
+}
+.homePage .newSnippetView {
+  width: 800px;
+  background-color: lightcyan;
+}
+.homePage .newSnippetView .newSnippetView_btnsContainer {
+  width: 500px;
+  background-color: lavender;
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+}
+.homePage .newSnippetView .newSnippetView_btn {
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 8px;
+}
